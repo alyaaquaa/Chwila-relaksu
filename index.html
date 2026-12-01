@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chwila relaksu – studio masażu</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <!-- Sekcja 1: Hero -->
+    <header id="hero">
+        <div class="container">
+            <p class="studio-name">Chwila relaksu – studio masażu</p>
+
+            <h1>Umów wizytę w studiu masażu online w 30 sekund</h1>
+
+            <p class="subtitle">
+                Wybierz zabieg i dogodną porę bez dzwonienia,
+                zakładania konta i bez przedpłaty.
+            </p>
+
+            <a href="#rezerwacja" class="cta"
+               id="cta-hero" data-cta-location="hero">
+                Przejdź do szybkiej rezerwacji
+            </a>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Sekcja 2: Oferta -->
+        <section id="oferta">
+            <div class="container">
+                <h2>Nasza oferta</h2>
+
+                <p class="section-description">
+                    Wybierz masaż dopasowany do Twoich potrzeb.
+                </p>
+
+                <div class="oferta">
+
+                    <article class="service-card">
+                        <h3>Masaż klasyczny</h3>
+                        <p>Rozluźnienie mięśni i poprawa samopoczucia.</p>
+                        <p class="price">60 min | 180 zł</p>
+                    </article>
+
+                    <article class="service-card">
+                        <h3>Masaż relaksacyjny</h3>
+                        <p>Redukcja stresu i głęboki relaks.</p>
+                        <p class="price">60 min | 170 zł</p>
+                    </article>
+
+                    <article class="service-card">
+                        <h3>Masaż pleców i karku</h3>
+                        <p>Rozluźnienie po pracy przy komputerze.</p>
+                        <p class="price">30 min | 120 zł</p>
+                    </article>
+
+                    <article class="service-card">
+                        <h3>Masaż sportowy</h3>
+                        <p>Regeneracja i wsparcie po wysiłku.</p>
+                        <p class="price">60 min | 190 zł</p>
+                    </article>
+
+                </div>
+
+                <a href="#rezerwacja" class="cta"
+                   id="cta-oferta" data-cta-location="oferta">
+                    Przejdź do szybkiej rezerwacji
+                </a>
+
+            </div>
+        </section>
+
+        <!-- Sekcja 3: Funkcjonowanie rezerwacji -->
+        <section id="przebieg_rezerwacji">
+            <div class="container">
+                <h2>Jak działa rezerwacja?</h2>
+
+                <ol class="kroki">
+                    <li>
+                        <span class="step-number">1</span>
+                        Wybierz masaż i preferowaną porę dnia.
+                    </li>
+                    <li>
+                        <span class="step-number">2</span>
+                        Wypełnij i wyślij formularz.
+                    </li>
+                    <li>
+                        <span class="step-number">3</span>
+                        Otrzymaj potwierdzenie terminu mailowo.
+                    </li>
+                    <li>
+                        <span class="step-number">4</span>
+                        Zapłać za wizytę w studiu.
+                    </li>
+                </ol>
+
+                <div class="reservation-info">
+                    <p>
+                        Nie wiesz, który masaż wybrać?
+                        W formularzu możesz wybrać opcję doradztwa.
+                    </p>
+                    <p>
+                        Zgłoszenia wysłane po godzinie 19:00
+                        potwierdzamy następnego dnia roboczego
+                        do godziny 11:00.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Sekcja 4: Formularz -->
+        <section id="rezerwacja">
+            <div class="container">
+                <h2>Zarezerwuj wizytę</h2>
+
+                <p class="section-description">
+                    Bez zakładania konta i bez przedpłaty.
+                </p>
+
+                <form id="lead-form" novalidate>
+
+                    <p class="demo-info">
+                        Formularz demonstracyjny – dane nie są
+                        wysyłane i nie dokonujesz rzeczywistej rezerwacji.
+                    </p>
+
+                    <p class="required-info">
+                        Wszystkie pola oznaczone * są wymagane.
+                    </p>
+
+                    <div class="form-grid">
+
+                        <div class="pole">
+                            <label for="service_type">
+                                Rodzaj masażu *
+                            </label>
+
+                            <select id="service_type" required>
+                                <option value="">Wybierz masaż</option>
+                                <option value="klasyczny">Klasyczny</option>
+                                <option value="relaksacyjny">Relaksacyjny</option>
+                                <option value="plecy">Plecy i kark</option>
+                                <option value="sportowy">Sportowy</option>
+                                <option value="doradztwo">Potrzebuję doradztwa</option>
+                            </select>
+                        </div>
+
+                        <div class="pole">
+                            <label for="preferred_time_slot">
+                                Preferowana pora dnia *
+                            </label>
+
+                            <select id="preferred_time_slot" required>
+                                <option value="">Wybierz porę dnia</option>
+                                <option value="rano">Rano</option>
+                                <option value="poludnie">W południe</option>
+                                <option value="popoludnie">Po południu</option>
+                                <option value="wieczor">Wieczorem</option>
+                            </select>
+                        </div>
+
+                        <div class="pole full-width">
+                            <label for="email">Adres e-mail *</label>
+
+                            <input
+                                type="email"
+                                id="email"
+                                placeholder="test@example.com"
+                                required
+                            >
+                        </div>
+
+                    </div>
+
+                    <button type="submit" id="submit-button" disabled>
+                        Wyślij zgłoszenie
+                    </button>
+
+                    <p id="form-message" role="status" aria-live="polite"></p>
+
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Chwila relaksu – studio masażu</p>
+    </footer>
+
+</body>
+</html>
